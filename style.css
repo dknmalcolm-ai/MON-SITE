@@ -1,0 +1,49 @@
+img{
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
+.body{
+    background-color: white;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 736px;
+}
+body{
+   background-color:rgba(240, 197, 146, 0.856);
+   font-family: "Young Serif", serif;
+   padding: 20px;
+}
+  
+   
+h2 {
+  color: brown;
+  font-family: "Young Serif", serif;
+ 
+}
+
+.tps{
+    color: brown;
+    font-size: 20px;
+}
+.preparation{
+    background-color: rgba(240, 197, 146, 0.856);
+    margin: 25px 0;
+    border-radius: 10px;
+    padding: 25px;
+
+}
+td{
+   padding: 12px 15px;
+}
+table{
+    border-collapse: collapse;
+   width: 100%;
+}
+.attribution{
+    text-align: center;
+    font-size: 15px;
+}
